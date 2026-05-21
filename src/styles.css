@@ -1,0 +1,16 @@
+body {
+  background-color: #f2f2f2;
+}
+
+.card img {
+  height: 350px;
+  object-fit: cover;
+}
+
+.card {
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
